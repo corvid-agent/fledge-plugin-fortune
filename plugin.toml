@@ -1,0 +1,21 @@
+[plugin]
+name = "fortune"
+version = "1.1.0"
+description = "Random fortune cookies, tech wisdom, and inspirational quotes"
+author = "corvid-agent"
+license = "MIT"
+repository = "https://github.com/corvid-agent/fledge-plugin-fortune"
+keywords = ["fortune", "quote", "wisdom", "inspiration", "fun"]
+min_fledge_version = "0.10.0"
+
+[plugin.commands.random]
+description = "Show a random fortune"
+usage = "fledge fortune random [--category <CATEGORY>]"
+
+[plugin.commands.categories]
+description = "List available fortune categories"
+usage = "fledge fortune categories"
+
+[plugin.commands.zen]
+description = "Show a programming zen/wisdom quote"
+usage = "fledge fortune zen"
